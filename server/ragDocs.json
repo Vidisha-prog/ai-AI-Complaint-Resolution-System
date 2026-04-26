@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Complaint Submission Guide",
+    "content": "Users should submit clear issue descriptions with location and contact details. The system auto-detects category and priority, then routes to the proper department."
+  },
+  {
+    "title": "Priority Definitions",
+    "content": "LOW means minor inconvenience. NORMAL means standard issue. HIGH means significant service disruption. URGENT means safety risk or critical outage requiring immediate action."
+  },
+  {
+    "title": "Supported Departments",
+    "content": "ComplaintIQ supports Electrical Department, Water Department, Sanitation Department, Maintenance Department, Security Department, and IT Support."
+  },
+  {
+    "title": "Tracking Complaints",
+    "content": "Users can track status by complaint ID in format CIQ-XXX. Common statuses are Pending, In Progress, Resolved, and Closed."
+  },
+  {
+    "title": "Admin Workflow",
+    "content": "Admins review all complaints, update status, monitor analytics, and manage departments. Admin access should only use the dedicated admin login page."
+  }
+]

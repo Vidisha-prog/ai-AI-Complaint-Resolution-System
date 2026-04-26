@@ -1,0 +1,289 @@
+{
+  "users": [
+    {
+      "id": "U862402",
+      "name": "vrush",
+      "email": "vrushali.parmar@cumminscollege.in",
+      "password": "vrush@2005",
+      "joinedDate": "2026-03-31"
+    },
+    {
+      "id": "U324030",
+      "name": "Mantasha",
+      "email": "mantasha.shaikh@cumminscollege.in",
+      "password": "Mantasha05",
+      "joinedDate": "2026-03-31"
+    },
+    {
+      "id": "U455965",
+      "name": "vidi",
+      "email": "vidishathool305@gmail.com",
+      "password": "vidisha05",
+      "joinedDate": "2026-03-31"
+    },
+    {
+      "id": "U208770",
+      "name": "Vrushali",
+      "email": "vrushliparmar@gmail.com",
+      "password": "Vrush@09",
+      "joinedDate": "2026-04-02"
+    },
+    {
+      "id": "U901231",
+      "name": "vidisha",
+      "email": "vidisha.thool@cumminscollege.in",
+      "password": "vidisha05",
+      "joinedDate": "2026-04-02"
+    },
+    {
+      "id": "U702610",
+      "name": "avidnya ",
+      "email": "avidnya.nalawade@cumminscollege.in",
+      "password": "avidhya04",
+      "joinedDate": "2026-04-03"
+    },
+    {
+      "id": "U079520",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "password123",
+      "joinedDate": "2026-04-06"
+    },
+    {
+      "id": "U399515",
+      "name": "Dhananjay",
+      "email": "dhananjaythool@gmail.com",
+      "password": "dhananjay05",
+      "joinedDate": "2026-04-12"
+    },
+    {
+      "id": "U784758",
+      "name": "Komal",
+      "email": "komal.sikchi@cumminscollege.in",
+      "password": "komal06",
+      "joinedDate": "2026-04-13"
+    },
+    {
+      "id": "U831244",
+      "name": "Sayali",
+      "email": "saylihirkar@gmail.com",
+      "password": "Sayali05",
+      "joinedDate": "2026-04-15"
+    },
+    {
+      "id": "U375798",
+      "name": "Pratiksha",
+      "email": "pratiksha.birajdar@cumminscollege.in",
+      "password": "prat2005",
+      "joinedDate": "2026-04-15"
+    },
+    {
+      "id": "U964745",
+      "name": "Astha",
+      "email": "astha.thool@gmail.com",
+      "password": "Astha005",
+      "joinedDate": "2026-04-19"
+    },
+    {
+      "id": "U872920",
+      "name": "Test User",
+      "email": "test@test.com",
+      "password": "test123",
+      "joinedDate": "2026-04-20"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "CIQ-016",
+      "userId": "pratiksha.birajdar@cumminscollege.in",
+      "text": "i have urgent issue my house pipe is leake",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "water",
+      "priority": "HIGH",
+      "department": "Water Department",
+      "status": "Resolved",
+      "date": "2026-04-20"
+    },
+    {
+      "id": "CIQ-015",
+      "userId": "astha.thool@gmail.com",
+      "text": "i have urgent water issue",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "water",
+      "priority": "HIGH",
+      "department": "Water Department",
+      "status": "Resolved",
+      "date": "2026-04-19"
+    },
+    {
+      "id": "CIQ-014",
+      "userId": "astha.thool@gmail.com",
+      "text": "i have urgent water issue",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "water",
+      "priority": "HIGH",
+      "department": "Water Department",
+      "status": "Pending",
+      "date": "2026-04-19"
+    },
+    {
+      "id": "CIQ-013",
+      "userId": "pratiksha.birajdar@cumminscollege.in",
+      "text": "i have water issue on urgent bases",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "water",
+      "priority": "HIGH",
+      "department": "Water Department",
+      "status": "In Progress",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "CIQ-012",
+      "userId": "saylihirkar@gmail.com",
+      "text": "I have issue in security department. My security is very weak, she said.",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "security",
+      "priority": "NORMAL",
+      "department": "Security Department",
+      "status": "Resolved",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "CIQ-011",
+      "userId": "komal.sikchi@cumminscollege.in",
+      "text": "Hey hello I have urgent pipe issue please solve that issue.",
+      "location": "wardha",
+      "contact": "7798351696",
+      "category": "water",
+      "priority": "HIGH",
+      "department": "Water Department",
+      "status": "Pending",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "CIQ-010",
+      "userId": "komal.sikchi@cumminscollege.in",
+      "text": "urgent electricity shortage",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "electricity",
+      "priority": "HIGH",
+      "department": "Electrical Department",
+      "status": "Pending",
+      "date": "2026-04-13"
+    },
+    {
+      "id": "CIQ-009",
+      "userId": "dhananjaythool@gmail.com",
+      "text": "Hello I have urgent pipe leakage in my bathroom. Please solution.",
+      "location": "pune",
+      "contact": "9699022506",
+      "category": "water",
+      "priority": "HIGH",
+      "department": "Water Department",
+      "status": "Pending",
+      "date": "2026-04-13"
+    },
+    {
+      "id": "CIQ-008",
+      "userId": "dhananjaythool@gmail.com",
+      "text": "my water pipe is keae i want urgent help",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "water",
+      "priority": "HIGH",
+      "department": "Water Department",
+      "status": "Resolved",
+      "date": "2026-04-13"
+    },
+    {
+      "id": "CIQ-007",
+      "userId": "test@example.com",
+      "text": "The lights in the hallway are flickering and some are broken.",
+      "location": "",
+      "contact": "",
+      "category": "electricity",
+      "priority": "NORMAL",
+      "department": "Electrical Department",
+      "status": "Resolved",
+      "date": "2026-04-06"
+    },
+    {
+      "id": "CIQ-006",
+      "userId": "avidnya.nalawade@cumminscollege.in",
+      "text": "loose connection",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "maintenance",
+      "priority": "NORMAL",
+      "department": "Electrical Department",
+      "status": "Resolved",
+      "date": "2026-04-03"
+    },
+    {
+      "id": "CIQ-005",
+      "userId": "vidisha.thool@cumminscollege.in",
+      "text": "bhb",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "maintenance",
+      "priority": "NORMAL",
+      "department": "Water Department",
+      "status": "Resolved",
+      "date": "2026-04-02"
+    },
+    {
+      "id": "CIQ-004",
+      "userId": "vrushliparmar@gmail.com",
+      "text": "water i not coming",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "maintenance",
+      "priority": "NORMAL",
+      "department": "Water Department",
+      "status": "Resolved",
+      "date": "2026-04-02"
+    },
+    {
+      "id": "CIQ-003",
+      "userId": "vidishathool305@gmail.com",
+      "text": "chutiya",
+      "location": "hghj",
+      "contact": "5465464534687",
+      "category": "maintenance",
+      "priority": "NORMAL",
+      "department": "IT Support",
+      "status": "Resolved",
+      "date": "2026-03-31"
+    },
+    {
+      "id": "CIQ-002",
+      "userId": "mantasha.shaikh@cumminscollege.in",
+      "text": "Threathen ",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "maintenance",
+      "priority": "NORMAL",
+      "department": "Security Department",
+      "status": "Resolved",
+      "date": "2026-03-31"
+    },
+    {
+      "id": "CIQ-001",
+      "userId": "vrushali.parmar@cumminscollege.in",
+      "text": "leak of water",
+      "location": "pune",
+      "contact": "9699022406",
+      "category": "maintenance",
+      "priority": "NORMAL",
+      "department": "Water Department",
+      "status": "Resolved",
+      "date": "2026-03-31"
+    }
+  ]
+}
